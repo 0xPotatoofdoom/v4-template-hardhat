@@ -1,0 +1,35 @@
+{
+  "name": "v4-hooks-template-hardhat",
+  "version": "1.0.0",
+  "description": "A template for writing Uniswap v4 Hooks using Hardhat 3",
+  "type": "module",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "coverage": "hardhat test --coverage",
+    "deploy:anvil": "hardhat run scripts/deploy.js --network localhost"
+  },
+  "keywords": [
+    "uniswap",
+    "v4",
+    "hooks",
+    "hardhat"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.0.3",
+    "@nomicfoundation/hardhat-mocha": "^3.0.2",
+    "@nomicfoundation/hardhat-network-helpers": "^3.0.1",
+    "@nomicfoundation/hardhat-verify": "^3.0.3",
+    "@nomicfoundation/hardhat-viem": "^3.0.0",
+    "@types/chai": "^5.2.3",
+    "@types/mocha": "^10.0.10",
+    "chai": "^6.2.0",
+    "hardhat": "^3.0.7",
+    "mocha": "^11.7.4",
+    "viem": "^2.38.3"
+  },
+  "dependencies": {
+    "@uniswap/v4-periphery": "^1.0.3"
+  }
+}
